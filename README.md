@@ -1,16 +1,45 @@
-## Hi there 👋
+ Hi, I'm Kirti Tomar! 👋
 
-<!--
-**Kirti-Tomar/kirti-tomar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Aspiring Data Analyst | Python Developer | BCA Student
 
-Here are some ideas to get you started:
+🎓 Currently pursuing my graduation at Galgotias University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Data Analytics, Python Programming, Machine Learning, and Technology.
+
+🌱 Continuously learning new technologies and improving my technical skills.
+
+🚀 I enjoy working on practical projects, solving problems, and exploring new ideas.
+
+ 🛠️ Technical Skills
+
+- Programming: Python
+- Data Analysis: Microsoft Excel
+- Libraries: Pandas, NumPy, Matplotlib, Scikit-learn
+- Tools: VS Code, Jupyter Notebook, GitHub
+- Other Skills: Machine Learning, Data Visualization
+
+ 📂 Featured Projects
+
+AQI Prediction Using Machine Learning**
+- Developed a machine learning project to predict Air Quality Index (AQI).
+- Worked with air quality datasets and data preprocessing.
+- Explored data visualization and predictive modelling.
+
+ 💼 Experience & Certifications
+
+- Python Programming Intern – CodSoft
+- NPTEL Certified – Entrepreneurship
+- Microsoft Excel Certification
+
+ 🎯 Currently Working On
+
+- Improving my Python and Excel skills.
+- Learning Power BI and advanced data analytics.
+- Building practical projects to strengthen my portfolio.
+
+ 🤝 Let's Connect!
+
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/kirti-tomar-410a5832b/)
+- GitHub: [Explore my repositories](https://github.com/)
+
+⭐ Thanks for visiting my profile! Feel free to explore my projects and connect with me.
